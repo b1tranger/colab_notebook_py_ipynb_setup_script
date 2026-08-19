@@ -1,0 +1,5 @@
+# Deep Learning, Hyperparameter Tuning & External Datasets
+-r requirements-ml.txt
+tensorflow>=2.15.0
+optuna>=3.4.0
+kaggle>=1.6.0
